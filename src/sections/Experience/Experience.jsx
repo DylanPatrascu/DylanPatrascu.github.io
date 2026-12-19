@@ -16,9 +16,21 @@ function Experience() {
     {
       logo: STXLogo, 
       company: "OVA",
+      title: "Quality Assurance Technician",
+      location: "Hybrid",
+      dates: "September 2026 - Present",
+      tech: "Unity, C#, Jira, Confluence",
+      description: [
+        `• Identified, documented, and verified bugs, fixes, and new features using tools such as Jira and Gitlab.
+        • Worked closely with developers and cross-functional teams in Agile Scrum sprints to support the development and testing of our SaaS and XR platforms, including daily standups and release testing.
+        • Developed a C# automation script to compare Unity Events CSV and JSON outputs against internal documentation, helping identify inconsistencies and improve data validation workflows.`
+      ]
+    },{
+      logo: STXLogo, 
+      company: "OVA",
       title: "Junior Quality Analyst",
       location: "Hybrid",
-      dates: "December 2025 - Present",
+      dates: "December 2025 - September 2026",
       tech: "Unity, C#, Jira, Confluence",
       description: [
         `• Identified, documented, and verified bugs, fixes, and new features using tools such as Jira and Gitlab.
@@ -28,7 +40,7 @@ function Experience() {
     },{
       logo: threeclipseLogo, 
       company: "Threeclipse Studios",
-      title: "Engineer",
+      title: "Game Programmer",
       location: "Remote",
       dates: "January 2026 - Present",
       tech: "Unity, C#, Trello",
@@ -41,7 +53,7 @@ function Experience() {
     },{
       logo: threeclipseLogo, 
       company: "Threeclipse Studios",
-      title: "Programmer",
+      title: "Game Programmer",
       location: "Remote",
       dates: "September 2025 - December 2025",
       tech: "Unity, C#, Trello",
